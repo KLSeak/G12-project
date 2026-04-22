@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Restaurant Menu</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts: Playfair Display = fancy heading, Lato = clean body text -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVBAR
+  ============================================= -->
+  <nav>
+    <!-- TODO: Change to your restaurant name -->
+    <div class="logo">🍽️ LS RESTAURANT</div>
+    <ul>
+      <li><a href="#starters">Starters</a></li>
+      <li><a href="#mains">Main Course</a></li>
+      <li><a href="#desserts">Desserts</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- =============================================
+       HERO BANNER
+  ============================================= -->
+  <section id="hero">
+    <span class="badge">🌟 Est. 2024</span>
+
+    <!-- TODO: Change to your restaurant name and slogan -->
+    <h1>LS<br>Restaurant</h1>
+    <p>Fresh ingredients, authentic flavors, unforgettable dining experiences.</p>
+  </section>
+
+
+  <!-- =============================================
+       STARTERS SECTION
+  ============================================= -->
+  <section id="starters">
+    <div class="divider"></div>
+    <h2 class="section-title">Starters</h2>
+    <p class="section-subtitle">Begin your meal with our delicious appetizers</p>
+
+    <!-- Flex row of menu cards -->
+    <div class="menu-row">
+
+      <!-- CARD 1 -->
+      <!-- TODO: Replace image, name, price, description and tags -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=600" alt="Bruschetta"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Bruschetta</h3>
+            <span class="price">$6.50</span>
+          </div>
+          <p>Toasted bread topped with fresh tomatoes, garlic, basil and olive oil.</p>
+          <div class="tags">
+            <span>🌱 Vegan</span>
+            <span>🍞 Crispy</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=600" alt="Soup"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Tomato Soup</h3>
+            <span class="price">$5.00</span>
+          </div>
+          <p>Rich, slow-cooked tomato soup served with a slice of crusty bread.</p>
+          <div class="tags">
+            <span>🔥 Hot</span>
+            <span>🌿 Fresh</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=600" alt="Salad"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Garden Salad</h3>
+            <span class="price">$7.00</span>
+          </div>
+          <p>Fresh mixed greens, cherry tomatoes, cucumber, and house dressing.</p>
+          <div class="tags">
+            <span>🥗 Healthy</span>
+            <span>🌱 Vegan</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .menu-row -->
+  </section>
+
+
+  <!-- =============================================
+       MAIN COURSE SECTION
+  ============================================= -->
+  <section id="mains">
+    <div class="divider"></div>
+    <h2 class="section-title">Main Course</h2>
+    <p class="section-subtitle">Hearty and satisfying dishes made with love</p>
+
+    <div class="menu-row">
+
+      <!-- CARD 1 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1548943487-a2e4e43b4853?w=600" alt="Pasta"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Spaghetti Carbonara</h3>
+            <span class="price">$14.00</span>
+          </div>
+          <p>Classic Italian pasta with creamy egg sauce, crispy bacon and parmesan.</p>
+          <div class="tags">
+            <span>🍝 Pasta</span>
+            <span>⭐ Popular</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Grilled Chicken"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Grilled Chicken</h3>
+            <span class="price">$16.00</span>
+          </div>
+          <p>Juicy grilled chicken breast with roasted vegetables and herb sauce.</p>
+          <div class="tags">
+            <span>🍗 Grilled</span>
+            <span>💪 High Protein</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600" alt="Burger"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Classic Beef Burger</h3>
+            <span class="price">$13.50</span>
+          </div>
+          <p>Juicy beef patty, melted cheddar, lettuce, tomato in a toasted brioche bun.</p>
+          <div class="tags">
+            <span>🍔 Burger</span>
+            <span>🔥 Grilled</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .menu-row -->
+  </section>
+
+
+  <!-- =============================================
+       DESSERTS SECTION
+  ============================================= -->
+  <section id="desserts">
+    <div class="divider"></div>
+    <h2 class="section-title">Desserts</h2>
+    <p class="section-subtitle">End your meal on a sweet note</p>
+
+    <div class="menu-row">
+
+      <!-- CARD 1 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600" alt="Tiramisu"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Tiramisu</h3>
+            <span class="price">$8.00</span>
+          </div>
+          <p>Classic Italian dessert with espresso-soaked ladyfingers and mascarpone cream.</p>
+          <div class="tags">
+            <span>☕ Coffee</span>
+            <span>🇮🇹 Italian</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600" alt="Chocolate Cake"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Chocolate Lava Cake</h3>
+            <span class="price">$9.00</span>
+          </div>
+          <p>Warm chocolate cake with a gooey molten center, served with vanilla ice cream.</p>
+          <div class="tags">
+            <span>🍫 Chocolate</span>
+            <span>🔥 Warm</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="menu-card">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600" alt="Ice Cream"/>
+        <div class="card-body">
+          <div class="card-top">
+            <h3>Gelato Trio</h3>
+            <span class="price">$7.50</span>
+          </div>
+          <p>Three scoops of house-made gelato. Choose from vanilla, strawberry or pistachio.</p>
+          <div class="tags">
+            <span>🍨 Cold</span>
+            <span>🌿 3 Flavors</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .menu-row -->
+  </section>
+
+
+  <!-- =============================================
+       CONTACT / INFO SECTION
+  ============================================= -->
+  <section id="contact">
+    <!-- TODO: Update with your restaurant's info -->
+    <h2>Visit Us Today</h2>
+    <p>We are open every day and ready to serve you!</p>
+
+    <div class="info-row">
+
+      <div class="info-box">
+        <p class="info-label">📍 Address</p>
+        <p class="info-value">123 Main Street<br>Phnom Penh, Cambodia</p>
+      </div>
+
+      <div class="info-box">
+        <p class="info-label">📞 Phone</p>
+        <p class="info-value">+855 12 345 678</p>
+      </div>
+
+      <div class="info-box">
+        <p class="info-label">🕐 Hours</p>
+        <p class="info-value">Mon – Fri: 10am – 10pm<br>Sat – Sun: 9am – 11pm</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer>
+    <p>Made with ❤️ by <span>Student Name</span> · Grade 12 Restaurant Menu Project</p>
+  </footer>
+
+</body>
+</html>

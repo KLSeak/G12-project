@@ -1,0 +1,374 @@
+/* =============================================
+       COLORS — Change these to your restaurant theme!
+    ============================================= */
+:root {
+  --bg: #fdf6ec; /* warm cream background   */
+  --dark: #1c1c1c; /* dark text               */
+  --brown: #7b3f00; /* heading brown           */
+  --orange: #e07b39; /* accent / button color   */
+  --card: #ffffff; /* menu card background    */
+  --border: #e8d9c5; /* card border color       */
+  --gray: #888888; /* description text        */
+  --yellow: #f5c842; /* star / badge color      */
+}
+
+/* =============================================
+         RESET
+      ============================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  color: var(--dark);
+  line-height: 1.6;
+}
+
+/* =============================================
+         NAVBAR
+      ============================================= */
+nav {
+  background-color: var(--dark);
+  padding: 16px 60px;
+
+  /* Flexbox: logo on the left, links on the right */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Restaurant name on the left */
+nav .logo {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  color: var(--yellow);
+  letter-spacing: 1px;
+}
+
+/* Nav links on the right */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 28px;
+}
+
+nav ul a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+nav ul a:hover {
+  color: var(--yellow);
+}
+
+/* On small screens: stack logo and links */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* =============================================
+         HERO / BANNER SECTION
+      ============================================= */
+#hero {
+  /* Background image with a dark overlay on top */
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600")
+      center / cover no-repeat;
+
+  height: 420px;
+
+  /* Flexbox to center all text inside */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  padding: 0 20px;
+}
+
+#hero .badge {
+  background-color: var(--orange);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+
+#hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 64px;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+
+#hero p {
+  font-size: 18px;
+  color: #dddddd;
+  max-width: 500px;
+}
+
+/* Shrink hero text on small screens */
+@media (max-width: 600px) {
+  #hero {
+    height: 320px;
+  }
+
+  #hero h1 {
+    font-size: 40px;
+  }
+
+  #hero p {
+    font-size: 15px;
+  }
+}
+
+/* =============================================
+         SHARED SECTION STYLES
+      ============================================= */
+section {
+  padding: 80px 60px;
+}
+
+/* Section title (e.g. "Starters", "Main Course") */
+.section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  color: var(--brown);
+  margin-bottom: 8px;
+}
+
+/* Small subtitle line below section title */
+.section-subtitle {
+  font-size: 15px;
+  color: var(--gray);
+  margin-bottom: 40px;
+}
+
+/* Thin decorative line below section title */
+.divider {
+  width: 50px;
+  height: 3px;
+  background-color: var(--orange);
+  border-radius: 2px;
+  margin-bottom: 12px;
+}
+
+/* Reduce padding on mobile */
+@media (max-width: 600px) {
+  section {
+    padding: 50px 20px;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+}
+
+/* =============================================
+         MENU CARDS ROW
+         A flex row that wraps so cards go to next
+         line when there is not enough space.
+      ============================================= */
+.menu-row {
+  display: flex;
+  flex-wrap: wrap; /* allow cards to wrap to next line */
+  gap: 24px;
+}
+
+/* Each menu item card */
+.menu-card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden; /* keeps image inside rounded corners */
+
+  /* flex: 1 means cards grow to share space equally */
+  flex: 1;
+  min-width: 260px; /* card won't shrink below 260px */
+
+  /* Subtle hover animation */
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* Food image at the top of each card */
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* crop image nicely without stretching */
+  display: block;
+}
+
+/* Text area inside the card */
+.menu-card .card-body {
+  padding: 20px;
+}
+
+/* Row with food name on left, price on right */
+.menu-card .card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+/* Food name */
+.menu-card h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  color: var(--dark);
+}
+
+/* Price */
+.menu-card .price {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+/* Food description */
+.menu-card p {
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 14px;
+}
+
+/* Tags row (e.g. Spicy, Vegan) */
+.menu-card .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.menu-card .tags span {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 12px;
+  color: var(--gray);
+  font-weight: 700;
+}
+
+/* On small screens: cards go full width */
+@media (max-width: 500px) {
+  .menu-card {
+    min-width: 100%;
+  }
+}
+
+/* =============================================
+         STARTERS SECTION
+      ============================================= */
+#starters {
+  background-color: var(--bg);
+}
+
+/* =============================================
+         MAIN COURSE SECTION
+      ============================================= */
+#mains {
+  background-color: #fff8f0; /* slightly different background */
+}
+
+/* =============================================
+         DESSERTS SECTION
+      ============================================= */
+#desserts {
+  background-color: var(--bg);
+}
+
+/* =============================================
+         CONTACT / INFO SECTION
+      ============================================= */
+#contact {
+  background-color: var(--dark);
+  padding: 60px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+  color: var(--yellow);
+  margin-bottom: 16px;
+}
+
+#contact p {
+  font-size: 16px;
+  color: #aaaaaa;
+  margin-bottom: 8px;
+}
+
+/* Info row (address, phone, hours) */
+.info-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 36px;
+}
+
+.info-box {
+  text-align: center;
+}
+
+.info-box .info-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 6px;
+}
+
+.info-box .info-value {
+  font-size: 15px;
+  color: #cccccc;
+}
+
+/* =============================================
+         FOOTER
+      ============================================= */
+footer {
+  background-color: #111111;
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 13px;
+  color: #555555;
+  border-top: 1px solid #222222;
+}
+
+footer span {
+  color: var(--orange);
+}
